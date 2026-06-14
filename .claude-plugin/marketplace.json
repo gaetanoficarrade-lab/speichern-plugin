@@ -1,0 +1,23 @@
+{
+  "name": "gaetano-skills",
+  "owner": {
+    "name": "Gaetano Ficarra"
+  },
+  "metadata": {
+    "description": "Kleine, praktische Claude-Code-Skills auf einfachem Deutsch."
+  },
+  "plugins": [
+    {
+      "name": "speichern",
+      "source": "./",
+      "description": "Skill /speichern: hält den kompletten Stand der aktuellen Arbeit in einer Datei fest, so dass man später genau dort weitermachen kann, wo man aufgehört hat.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Gaetano Ficarra"
+      },
+      "license": "MIT",
+      "keywords": ["skill", "speichern", "session", "save", "deutsch"],
+      "category": "workflow"
+    }
+  ]
+}

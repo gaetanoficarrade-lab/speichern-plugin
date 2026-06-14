@@ -1,0 +1,18 @@
+{
+  "name": "speichern",
+  "version": "1.0.0",
+  "description": "Skill /speichern: hält den kompletten Stand der aktuellen Arbeit in einer Datei fest, so dass man später genau dort weitermachen kann, wo man aufgehört hat.",
+  "author": {
+    "name": "Gaetano Ficarra"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skill",
+    "speichern",
+    "session",
+    "save",
+    "deutsch"
+  ],
+  "skills": ["./skills/"]
+}
