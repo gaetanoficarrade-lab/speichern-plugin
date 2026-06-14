@@ -1,7 +1,7 @@
 {
   "name": "speichern",
-  "version": "1.0.0",
-  "description": "Skill /speichern: hält den kompletten Stand der aktuellen Arbeit in einer Datei fest, so dass man später genau dort weitermachen kann, wo man aufgehört hat.",
+  "version": "1.1.0",
+  "description": "Skills /speichern und /weitermachen: Arbeitsstand in einer Datei festhalten und beim nächsten Mal genau dort weitermachen, wo man aufgehört hat.",
   "author": {
     "name": "Gaetano Ficarra"
   },
@@ -10,8 +10,10 @@
     "claude-code",
     "skill",
     "speichern",
+    "weitermachen",
     "session",
     "save",
+    "resume",
     "deutsch"
   ],
   "skills": ["./skills/"]

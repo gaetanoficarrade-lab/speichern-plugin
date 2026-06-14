@@ -1,8 +1,11 @@
-# speichern – Claude Code Skill
+# speichern – Claude Code Skills
 
-Ein winziger Skill für Claude Code. Du tippst **`/speichern`** und Claude hält den
-kompletten Stand eurer Arbeit in einer Datei fest. Beim nächsten Mal liest du die
-Datei und machst genau dort weiter, wo du aufgehört hast.
+Zwei winzige Skills für Claude Code, die zusammenarbeiten:
+
+- **`/speichern`** — Claude hält den kompletten Stand eurer Arbeit in einer Datei fest.
+- **`/weitermachen`** — Claude liest den letzten Stand und knüpft genau dort an.
+
+So kannst du jederzeit aufhören und beim nächsten Mal nahtlos weitermachen.
 
 ## Was passiert beim `/speichern`
 
@@ -14,6 +17,12 @@ Claude geht die ganze Unterhaltung durch und legt im aktuellen Projektordner an:
 In der Datei steht: worum es geht, was schon gemacht wurde, die wichtigen
 Entscheidungen, der aktuelle Stand, die nächsten Schritte und die wichtigen
 Dateien. Alles in einfachem Deutsch.
+
+## Was passiert beim `/weitermachen`
+
+Claude liest `Speicherstände/LETZTER-STAND.md`, fasst kurz zusammen, wo ihr steht,
+zeigt die offenen Punkte und fragt, ob es beim ersten weitermachen soll. Ist kein
+Stand vorhanden, sagt Claude das ehrlich, statt zu raten.
 
 ## Installieren (der einfache Weg, als Plugin)
 
@@ -39,8 +48,9 @@ Claude Code neu starten, dann ist `/speichern` verfügbar.
 
 ## Weitermachen beim nächsten Mal
 
-Sag einfach: *"Lies `Speicherstände/LETZTER-STAND.md` und mach da weiter."*
-Ganz oben in der Datei steht auch eine kurze Anleitung für Claude.
+Tipp einfach **`/weitermachen`**. Alternativ sagst du: *"Lies
+`Speicherstände/LETZTER-STAND.md` und mach da weiter."* Ganz oben in der Datei
+steht auch eine kurze Anleitung für Claude.
 
 ## Sicherheit
 
